@@ -11,7 +11,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: KERN verification gate
-        uses: newmathphys/kern@main
+        uses: newmathphys/kern@v2.8.28
         with:
           path: .
           base: ${{ github.base_ref }}
